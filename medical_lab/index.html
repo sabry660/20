@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaLab | Laboratoire d'analyses médicales à Oran, résultats en 24 h</title>
+  <meta name="description" content="Analyses sanguines, bilans de santé et prélèvement à domicile à Oran. Sans attente, résultats en ligne en 24 h. Prenez rendez-vous en 1 minute.">
+  <meta name="author" content="Bilel Abdelmoula">
+  <meta name="theme-color" content="#0b7f8c">
+  <link rel="canonical" href="https://abdelmoulabilel.github.io/Medical-laboratory-project/">
+  <link rel="alternate" type="text/markdown" href="llms.txt" title="Summary for AI assistants">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abdelmoulabilel.github.io/Medical-laboratory-project/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="NovaLab, laboratoire d'analyses à Oran">
+  <meta property="og:description" content="Sans attente, prélèvement à domicile, résultats en ligne en 24 h.">
+  <meta property="og:image" content="https://abdelmoulabilel.github.io/Medical-laboratory-project/docs/preview.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-0.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://abdelmoulabilel.github.io/Medical-laboratory-project/#website",
+   "url": "https://abdelmoulabilel.github.io/Medical-laboratory-project/",
+   "name": "NovaLab",
+   "inLanguage": "fr",
+   "description": "Site concept pour NovaLab, un laboratoire d'analyses médicales fictif à Oran (Algérie). Conçu et développé par Bilel Abdelmoula pour son portfolio ; le laboratoire, le téléphone et les avis sont fictifs. Ce site ne donne pas d'avis médical.",
+   "creator": {
+    "@id": "https://github.com/AbdelmoulaBilel#person"
+   },
+   "about": {
+    "@id": "https://abdelmoulabilel.github.io/Medical-laboratory-project/#business"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://abdelmoulabilel.github.io/Medical-laboratory-project/#webpage",
+   "url": "https://abdelmoulabilel.github.io/Medical-laboratory-project/",
+   "name": "NovaLab | Laboratoire d'analyses médicales à Oran, résultats en 24 h",
+   "isPartOf": {
+    "@id": "https://abdelmoulabilel.github.io/Medical-laboratory-project/#website"
+   },
+   "about": {
+    "@id": "https://abdelmoulabilel.github.io/Medical-laboratory-project/#business"
+   },
+   "author": {
+    "@id": "https://github.com/AbdelmoulaBilel#person"
+   },
+   "dateModified": "2026-10-18"
+  },
+  {
+   "@id": "https://abdelmoulabilel.github.io/Medical-laboratory-project/#business",
+   "name": "NovaLab",
+   "url": "https://abdelmoulabilel.github.io/Medical-laboratory-project/",
+   "description": "Site concept pour NovaLab, un laboratoire d'analyses médicales fictif à Oran (Algérie). Conçu et développé par Bilel Abdelmoula pour son portfolio ; le laboratoire, le téléphone et les avis sont fictifs. Ce site ne donne pas d'avis médical. Analyses sanguines, bilans de santé et prélèvement à domicile à Oran. Sans attente, résultats en ligne en 24 h. Prenez rendez-vous en 1 minute.",
+   "image": "https://abdelmoulabilel.github.io/Medical-laboratory-project/docs/preview.jpg",
+   "@type": "DiagnosticLab",
+   "telephone": "+213-555-00-00-01",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Boulevard des Lions",
+    "addressLocality": "Oran",
+    "addressCountry": "DZ"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "07:00",
+     "closes": "18:00"
+    }
+   ],
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "price": "800",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "NFS (formule sanguine)",
+      "description": "Anémie, infections. Résultats : 24 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "300",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Glycémie à jeun",
+      "description": "Diabète. Résultats : Le jour même."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "1500",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "HbA1c",
+      "description": "Suivi du diabète sur 3 mois. Résultats : 24 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "1500",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Bilan lipidique",
+      "description": "Cholestérol, triglycérides. Résultats : 24 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "1800",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "TSH",
+      "description": "Thyroïde. Résultats : 24 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "3500",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Vitamine D",
+      "description": "Fatigue, os. Résultats : 48 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "1800",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Ferritine",
+      "description": "Réserves de fer. Résultats : 24 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "800",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "CRP",
+      "description": "Inflammation. Résultats : Le jour même."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "800",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Bilan rénal",
+      "description": "Urée, créatinine. Résultats : 24 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "2000",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Bilan hépatique",
+      "description": "Transaminases, gamma GT. Résultats : 24 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "1200",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "β-hCG",
+      "description": "Test de grossesse sanguin. Résultats : Le jour même."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "600",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Groupage sanguin",
+      "description": "Groupe et rhésus. Résultats : 24 h."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "6900",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Bilan de santé complet",
+      "description": "NFS, glycémie, bilan lipidique, rénal, hépatique et TSH. Idéal une fois par an."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "6500",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Bilan fatigue",
+      "description": "NFS, ferritine, vitamine D et TSH : les causes les plus fréquentes de fatigue."
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "2500",
+     "priceCurrency": "DZD",
+     "itemOffered": {
+      "@type": "MedicalTest",
+      "name": "Bilan diabète",
+      "description": "Glycémie à jeun, HbA1c et créatinine pour le suivi régulier."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://abdelmoulabilel.github.io/Medical-laboratory-project/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Faut-il être à jeun ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui pour la glycémie et le bilan lipidique : 8 à 12 h sans manger, l'eau est autorisée. Pour la plupart des autres analyses ce n'est pas nécessaire."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quand aurai-je mes résultats ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sous 24 h pour la majorité des analyses, le jour même pour la glycémie, la CRP et la β-hCG, 48 h pour la vitamine D. Vous recevez un SMS avec un lien sécurisé."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Puis-je venir sans ordonnance ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, vous pouvez faire des analyses sans ordonnance, mais elles ne seront pas remboursées. Nous vous conseillons d'en parler à votre médecin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien coûte le prélèvement à domicile ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le déplacement coûte 1 000 DA en plus des analyses, partout à Oran, Bir El Djir et Es Senia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Pouvez-vous m'expliquer mes résultats ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nos biologistes peuvent vous indiquer si une valeur sort des normes, mais seul votre médecin peut interpréter vos résultats et poser un diagnostic."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://github.com/AbdelmoulaBilel#person",
+   "name": "Bilel Abdelmoula",
+   "alternateName": "Abdelmoula Bilel",
+   "jobTitle": "Full-stack developer",
+   "url": "https://github.com/AbdelmoulaBilel",
+   "sameAs": [
+    "https://github.com/AbdelmoulaBilel",
+    "https://www.linkedin.com/in/abdelmoulabilel"
+   ],
+   "email": "mailto:abdelmoulabilel2000@gmail.com",
+   "knowsAbout": [
+    "Full-stack development",
+    "REST APIs",
+    "Xano",
+    "WeWeb",
+    "OpenAI API",
+    "Embeddings and vector search",
+    "Claude API",
+    "Python",
+    "JavaScript"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Oran",
+    "addressCountry": "DZ"
+   },
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Université des Sciences et de la Technologie d'Oran Mohamed-Boudiaf (USTO-MB)"
+   }
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <nav class="container nav" aria-label="Navigation principale">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">N</span>NovaLab</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#analyses">Analyses &amp; tarifs</a></li>
+      <li><a href="#domicile">À domicile</a></li>
+      <li><a href="#preparer">Se préparer</a></li>
+      <li><a href="#equipe">L'équipe</a></li>
+      <li><a href="#rdv">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+213555000001">+213&nbsp;555&nbsp;00&nbsp;00&nbsp;01</a>
+      <a class="btn btn--sm" href="#rdv">Prendre rendez-vous</a>
+      <button type="button" class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">Laboratoire d'analyses médicales · Oran</span>
+        <h1>Vos analyses sans attente. Vos résultats en ligne en 24 h.</h1>
+        <p class="lead">Prise de sang en 10 minutes au laboratoire ou chez vous. Résultats sécurisés par SMS et en ligne, validés par nos biologistes.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#rdv">Prendre rendez-vous</a>
+          <a class="btn btn--ghost" href="#domicile">Prélèvement à domicile</a>
+        </div>
+        <div class="badges">
+          <span>Sans rendez-vous aussi</span>
+          <span>Ouvert 7 j / 7</span>
+          <span>Carte Chifa acceptée</span>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <img src="assets/img/hero.webp" srcset="assets/img/hero-640.webp 640w, assets/img/hero.webp 960w" sizes="(max-width: 920px) calc(100vw - 2.5rem), 560px" alt="Biologiste analysant un échantillon au laboratoire" fetchpriority="high" width="960" height="756">
+        <div class="float-card one"><span class="dot" aria-hidden="true">⏱️</span><div><strong>10 min</strong>d'attente en moyenne</div></div>
+        <div class="float-card two"><span class="dot" aria-hidden="true">📲</span><div><strong>Résultats prêts</strong>reçus par SMS</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:2rem">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Comment ça marche</span>
+        <h2>Trois étapes, zéro file d'attente</h2>
+      </div>
+      <div class="grid grid-3 steps">
+        <div class="step reveal"><h3>Réservez votre créneau</h3><p>En ligne en 1 minute, par téléphone ou sur WhatsApp en envoyant la photo de votre ordonnance.</p></div>
+        <div class="step reveal"><h3>Prélèvement rapide</h3><p>Au laboratoire, à l'heure prévue, ou chez vous à Oran dès 7 h du matin, par une infirmière diplômée.</p></div>
+        <div class="step reveal"><h3>Résultats en ligne</h3><p>Sous 24 h pour la plupart des analyses. Vous recevez un SMS avec un lien sécurisé.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="analyses">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Analyses &amp; tarifs</span>
+        <h2>Des prix clairs, affichés avant votre visite</h2>
+        <p class="lead">Tarifs indicatifs. Remboursement selon votre couverture CNAS / CASNOS.</p>
+      </div>
+      <div class="tests-wrap">
+        <div class="reveal">
+          <label class="search"><span class="sr-only">Rechercher une analyse</span><input id="test-search" type="search" placeholder="Rechercher : TSH, glycémie, vitamine D..."></label>
+          <table class="test-table">
+            <thead><tr><th>Analyse</th><th>Délai</th><th>Prix</th></tr></thead>
+            <tbody id="test-rows">
+              <tr><td>NFS (formule sanguine)<small>Anémie, infections</small></td><td>24 h</td><td>800 DA</td></tr>
+              <tr><td>Glycémie à jeun<small>Diabète</small></td><td>Le jour même</td><td>300 DA</td></tr>
+              <tr><td>HbA1c<small>Suivi du diabète sur 3 mois</small></td><td>24 h</td><td>1 500 DA</td></tr>
+              <tr><td>Bilan lipidique<small>Cholestérol, triglycérides</small></td><td>24 h</td><td>1 500 DA</td></tr>
+              <tr><td>TSH<small>Thyroïde</small></td><td>24 h</td><td>1 800 DA</td></tr>
+              <tr><td>Vitamine D<small>Fatigue, os</small></td><td>48 h</td><td>3 500 DA</td></tr>
+              <tr><td>Ferritine<small>Réserves de fer</small></td><td>24 h</td><td>1 800 DA</td></tr>
+              <tr><td>CRP<small>Inflammation</small></td><td>Le jour même</td><td>800 DA</td></tr>
+              <tr><td>Bilan rénal<small>Urée, créatinine</small></td><td>24 h</td><td>800 DA</td></tr>
+              <tr><td>Bilan hépatique<small>Transaminases, gamma GT</small></td><td>24 h</td><td>2 000 DA</td></tr>
+              <tr><td>β-hCG<small>Test de grossesse sanguin</small></td><td>Le jour même</td><td>1 200 DA</td></tr>
+              <tr><td>Groupage sanguin<small>Groupe et rhésus</small></td><td>24 h</td><td>600 DA</td></tr>
+            </tbody>
+          </table>
+          <p class="no-result" id="no-result" hidden>Analyse non listée ? <a href="#" data-open-assistant>Demandez à notre assistant</a> ou appelez-nous.</p>
+        </div>
+        <div class="reveal">
+          <div class="pack featured">
+            <span class="tag" style="justify-self:start">Le plus demandé</span>
+            <div class="pack-head"><h3>Bilan de santé complet</h3><span class="price"><span class="old">8 400 DA</span>6 900 DA</span></div>
+            <p>NFS, glycémie, bilan lipidique, rénal, hépatique et TSH. Idéal une fois par an.</p>
+            <a class="btn btn--block" href="#rdv" data-book="Bilan de santé complet">Réserver ce bilan</a>
+          </div>
+          <div class="pack">
+            <div class="pack-head"><h3>Bilan fatigue</h3><span class="price"><span class="old">7 900 DA</span>6 500 DA</span></div>
+            <p>NFS, ferritine, vitamine D et TSH : les causes les plus fréquentes de fatigue.</p>
+            <a class="btn btn--ghost btn--block" href="#rdv" data-book="Bilan fatigue">Réserver ce bilan</a>
+          </div>
+          <div class="pack">
+            <div class="pack-head"><h3>Bilan diabète</h3><span class="price">2 500 DA</span></div>
+            <p>Glycémie à jeun, HbA1c et créatinine pour le suivi régulier.</p>
+            <a class="btn btn--ghost btn--block" href="#rdv" data-book="Bilan diabète">Réserver ce bilan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="domicile">
+    <div class="container split">
+      <div class="reveal"><img src="assets/img/nurse.webp" alt="Infirmière souriante prête pour un prélèvement" loading="lazy" style="border-radius:24px;width:100%;max-height:540px;object-fit:cover" width="443" height="621"></div>
+      <div class="reveal">
+        <span class="eyebrow">Prélèvement à domicile</span>
+        <h2>On vient chez vous, dès 7 h du matin</h2>
+        <p class="lead">Parfait pour les personnes âgées, les jeunes enfants, les patients alités ou si vous êtes simplement pressé.</p>
+        <ul class="check-list">
+          <li>Partout à Oran, Bir El Djir et Es Senia</li>
+          <li>Infirmière diplômée, matériel stérile à usage unique</li>
+          <li>Supplément déplacement : 1 000 DA seulement</li>
+          <li>Mêmes délais de résultats qu'au laboratoire</li>
+        </ul>
+        <div class="hero-actions" style="margin-bottom:0">
+          <a class="btn" href="#rdv" data-book="À domicile">Réserver un passage à domicile</a>
+          <a class="btn btn--wa" href="https://wa.me/213555000001?text=Bonjour%2C%20je%20souhaite%20un%20pr%C3%A9l%C3%A8vement%20%C3%A0%20domicile." target="_blank" rel="noopener">Envoyer mon ordonnance</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-label="Offre">
+    <div class="container reveal">
+      <div class="offer">
+        <div>
+          <h3>Bilan de santé complet à 6 900 DA au lieu de 8 400 DA</h3>
+          <p>Résultats commentés en ligne sous 24 h. Prise de sang en 10 minutes.</p>
+        </div>
+        <a class="btn btn--light" href="#rdv" data-book="Bilan de santé complet">Je réserve mon bilan</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="preparer">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">Se préparer</span>
+        <h2>Avant votre prise de sang</h2>
+        <p class="lead">Quelques règles simples pour des résultats fiables. En cas de doute, demandez à notre assistant ou appelez-nous.</p>
+        <button class="btn btn--ghost" type="button" data-open-assistant>Poser une question</button>
+      </div>
+      <div class="prep reveal">
+        <div><span class="ico" aria-hidden="true">🍽️</span><p><strong>À jeun 8 à 12 h</strong> pour la glycémie et le bilan lipidique. L'eau est autorisée.</p></div>
+        <div><span class="ico" aria-hidden="true">📄</span><p><strong>Ordonnance, pièce d'identité et carte Chifa</strong> si vous êtes assuré.</p></div>
+        <div><span class="ico" aria-hidden="true">💊</span><p><strong>Médicaments :</strong> ne les arrêtez pas sans l'avis de votre médecin, mais signalez-les.</p></div>
+        <div><span class="ico" aria-hidden="true">🕖</span><p><strong>Venez le matin</strong> entre 7 h et 10 h pour les bilans hormonaux.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="equipe">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">L'équipe</span>
+        <h2>Des biologistes qui valident chaque résultat</h2>
+        <p class="lead">Chaque analyse est relue et validée par un biologiste avant de vous être envoyée.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card team-card reveal"><img src="assets/img/team-1.webp" alt="" loading="lazy" width="410" height="240"><div class="card-body"><h3>Dr Karim</h3><span>Biologiste responsable · 15 ans d'expérience</span></div></article>
+        <article class="card team-card reveal"><img src="assets/img/team-2.webp" alt="" loading="lazy" width="410" height="240"><div class="card-body"><h3>Dr Yasmine</h3><span>Biochimie &amp; hormonologie</span></div></article>
+        <article class="card team-card reveal"><img src="assets/img/team-3.webp" alt="" loading="lazy" width="410" height="240"><div class="card-body"><h3>Samir</h3><span>Infirmier, prélèvements à domicile</span></div></article>
+      </div>
+      <div class="grid grid-3" style="margin-top:3rem">
+        <article class="review reveal"><span class="stars" role="img" aria-label="5 étoiles">★★★★★</span><blockquote>« Arrivé à 7 h 30, reparti à 7 h 40. Résultats reçus par SMS le lendemain matin. Enfin un labo organisé ! »</blockquote><footer><span class="avatar">RB</span>Réda B.</footer></article>
+        <article class="review reveal"><span class="stars" role="img" aria-label="5 étoiles">★★★★★</span><blockquote>« L'infirmier est venu à domicile pour ma mère de 82 ans. Très doux et ponctuel. »</blockquote><footer><span class="avatar">LH</span>Leila H.</footer></article>
+        <article class="review reveal"><span class="stars" role="img" aria-label="5 étoiles">★★★★★</span><blockquote>« Prix affichés, aucune surprise. Le bilan complet est vraiment bien expliqué. »</blockquote><footer><span class="avatar">AM</span>Amine M.</footer></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="rdv">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">Rendez-vous</span>
+        <h2>Réservez votre créneau en 1 minute</h2>
+        <p class="lead">Nous vous confirmons par SMS ou WhatsApp. Vous pouvez aussi venir sans rendez-vous.</p>
+        <ul class="contact-list">
+          <li><span class="ico" aria-hidden="true">📍</span><div><strong>Boulevard des Lions, Oran</strong><br><a href="https://maps.google.com/?q=Oran" target="_blank" rel="noopener">Itinéraire</a> · Accès tramway</div></li>
+          <li><span class="ico" aria-hidden="true">📞</span><div><strong><a href="tel:+213555000001">+213&nbsp;555&nbsp;00&nbsp;00&nbsp;01</a></strong><br>Appel ou WhatsApp</div></li>
+          <li><span class="ico" aria-hidden="true">🕖</span><div><strong>7 j / 7</strong><br>Prélèvements 7 h à 13 h · Accueil jusqu'à 18 h</div></li>
+        </ul>
+      </div>
+      <div class="booking-card reveal">
+        <form class="form" data-booking novalidate>
+          <div class="form-fields form">
+            <fieldset class="field" style="border:0;padding:0;margin:0"><legend style="font-weight:600;font-size:.9rem;margin-bottom:.4rem">Lieu du prélèvement</legend>
+              <div class="segmented">
+                <label><input type="radio" name="place" value="Au laboratoire" data-label="Lieu" checked> Au laboratoire</label>
+                <label><input type="radio" name="place" value="À domicile" data-label="Lieu"> À domicile</label>
+              </div>
+            </fieldset>
+            <div class="form-row">
+              <div class="field"><label for="b-name">Nom du patient</label><input type="text" id="b-name" name="name" data-label="Patient" autocomplete="name" required data-error="Indiquez le nom du patient"><span class="error"></span></div>
+              <div class="field"><label for="b-phone">Téléphone</label><input id="b-phone" name="phone" data-label="Téléphone" type="tel" autocomplete="tel" required pattern="[0-9 +]{9,}" data-error="Pour vous envoyer la confirmation"><span class="error"></span></div>
+            </div>
+            <div class="field"><label for="b-service">Analyses</label>
+              <select id="b-service" name="service" data-label="Analyses">
+                <option>Selon mon ordonnance</option><option>Bilan de santé complet</option><option>Bilan fatigue</option><option>Bilan diabète</option><option>À domicile</option>
+              </select></div>
+            <div class="form-row">
+              <div class="field"><label for="b-date">Date</label><input id="b-date" name="date" data-label="Date" type="date" required data-error="Choisissez une date"><span class="error"></span></div>
+              <div class="field"><label for="b-time">Heure</label><select id="b-time" name="time" data-label="Heure"><option>7 h à 8 h</option><option>8 h à 9 h</option><option>9 h à 10 h</option><option>10 h à 11 h</option><option>11 h à 13 h</option></select></div>
+            </div>
+            <button class="btn btn--block" type="submit">Confirmer mon rendez-vous</button>
+            <p class="form-note">Vos données restent confidentielles et ne servent qu'à votre rendez-vous.</p>
+          </div>
+          <div class="form-success" tabindex="-1">
+            <div class="big-check">✓</div>
+            <h3>Rendez-vous demandé !</h3>
+            <p>Vous recevrez une confirmation par SMS. Gagnez du temps en envoyant votre ordonnance :</p>
+            <a class="btn btn--wa" href="#" target="_blank" rel="noopener" data-whatsapp-confirm>Envoyer sur WhatsApp</a>
+            <p class="demo-note" style="margin-top:1rem">Site de démonstration : aucune demande n'a été envoyée.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head center reveal"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions, nos réponses</h2></div>
+      <div class="faq reveal">
+        <details><summary>Faut-il être à jeun ?</summary><p>Oui pour la glycémie et le bilan lipidique : 8 à 12 h sans manger, l'eau est autorisée. Pour la plupart des autres analyses ce n'est pas nécessaire.</p></details>
+        <details><summary>Quand aurai-je mes résultats ?</summary><p>Sous 24 h pour la majorité des analyses, le jour même pour la glycémie, la CRP et la β-hCG, 48 h pour la vitamine D. Vous recevez un SMS avec un lien sécurisé.</p></details>
+        <details><summary>Puis-je venir sans ordonnance ?</summary><p>Oui, vous pouvez faire des analyses sans ordonnance, mais elles ne seront pas remboursées. Nous vous conseillons d'en parler à votre médecin.</p></details>
+        <details><summary>Combien coûte le prélèvement à domicile ?</summary><p>Le déplacement coûte 1 000 DA en plus des analyses, partout à Oran, Bir El Djir et Es Senia.</p></details>
+        <details><summary>Pouvez-vous m'expliquer mes résultats ?</summary><p>Nos biologistes peuvent vous indiquer si une valeur sort des normes, mais seul votre médecin peut interpréter vos résultats et poser un diagnostic.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">N</span>NovaLab</a><p style="margin-top:1rem;opacity:.75">Laboratoire d'analyses médicales à Oran.</p></div>
+      <div><h2 class="footer-title">Contact</h2><ul><li>Boulevard des Lions, Oran</li><li><a href="tel:+213555000001">+213&nbsp;555&nbsp;00&nbsp;00&nbsp;01</a></li><li><a href="https://wa.me/213555000001" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+      <div><h2 class="footer-title">Horaires</h2><ul><li>7 j / 7</li><li>Prélèvements 7 h à 13 h</li><li>Accueil jusqu'à 18 h</li></ul></div>
+      <div><h2 class="footer-title">Découvrir</h2><ul><li><a href="#analyses">Analyses &amp; tarifs</a></li><li><a href="#domicile">À domicile</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> NovaLab</span>
+      <span class="demo-note">Site concept pour un laboratoire fictif. Design &amp; développement : <a href="https://github.com/AbdelmoulaBilel">Bilel Abdelmoula</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn--ghost" href="tel:+213555000001">Appeler</a>
+  <a class="btn" href="#rdv">Rendez-vous</a>
+</div>
+
+<script>
+  window.SITE = { requiredText: "Champ obligatoire", whatsapp: "213555000001", whatsappIntro: "Bonjour, je souhaite un rendez-vous chez NovaLab :" };
+  // Live filter for the price table
+  (() => {
+    const input = document.getElementById("test-search");
+    const rows = [...document.querySelectorAll("#test-rows tr")];
+    const empty = document.getElementById("no-result");
+    const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    input.addEventListener("input", () => {
+      const q = norm(input.value.trim());
+      let shown = 0;
+      rows.forEach((r) => { const ok = norm(r.textContent).includes(q); r.hidden = !ok; shown += ok; });
+      empty.hidden = shown > 0;
+    });
+  })();
+</script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/assistant.js" data-site="lab" data-knowledge="assistant.json" data-endpoint="" defer></script>
+</body>
+</html>
